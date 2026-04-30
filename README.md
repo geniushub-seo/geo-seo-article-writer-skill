@@ -91,4 +91,6 @@
 
 ## License
 
-MIT
+SEO公司 http://geniushub.cc/
+
+MIT 
